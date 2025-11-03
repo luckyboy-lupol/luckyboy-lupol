@@ -38,12 +38,6 @@
       <img src="https://skillicons.dev/icons?i=tailwindcss" alt="TailWind Css" />
       <img src="https://skillicons.dev/icons?i=materialui" alt="Material UI" />
       <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" />
-      <img src="https://skillicons.dev/icons?i=vue" alt="Vue" />
-      <img src="https://skillicons.dev/icons?i=jquery" alt="jQuery" />
-      <img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="Sass" width="48" height="48" />
-      <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="Prettier" width="48" height="48" />
-      <img src="https://skillicons.dev/icons?i=styledcomponents" alt="Styled Components" />
-      <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
     </td>
     <td width="50%">
         <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
@@ -53,13 +47,6 @@
         <img src="https://skillicons.dev/icons?i=symfony" alt="Symfony" />
         <img src="https://skillicons.dev/icons?i=django" alt="Django" />
         <img src="https://skillicons.dev/icons?i=flask" alt="Flask" />
-        <img src="https://skillicons.dev/icons?i=spring" alt="Spring" />
-        <img src="https://skillicons.dev/icons?i=java" alt="Java" />
-        <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" />
-        <img src="https://skillicons.dev/icons?i=ruby" alt="Ruby" />
-        <img src="https://skillicons.dev/icons?i=rails" alt="Ruby on Rails" />
-        <img src="https://skillicons.dev/icons?i=go" alt="Golang" />
-        <img src="https://skillicons.dev/icons?i=graphql" alt="GraphQL" />
     </td>
   </tr>
 </table>
@@ -87,19 +74,6 @@
     <img src="https://avatars.githubusercontent.com/u/124895701?s=200&v=4" alt="Cursor AI" width="48" height="48" />
     <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="48" height="48" />
     <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=git,github,gitlab,azure,vscode" alt="Git, GitHub, GitLab, Azure, VS Code" />
-    <img src="https://skillicons.dev/icons?i=figma,photoshop,nginx,postman,visualstudio" alt="Figma, Photoshop, Nginx, Postman, Visual Studio" />
-    <img src="https://skillicons.dev/icons?i=jenkins,githubactions" alt="CircleCI, GitHub Actions" />
-    <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" />
-    <img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" />
-    <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="Webpack" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" />
-    <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="48" height="48" />
-    <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="GraphQL" width="48" height="48" />
-    <img src="https://skillicons.dev/icons?i=jest,cypress" alt="Jest, Cypress" />
-    <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus, Grafana" />
-    <img src="https://skillicons.dev/icons?i=bash,powershell" alt="Bash, PowerShell" />
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
 </td>
   </tr>
 </table>
